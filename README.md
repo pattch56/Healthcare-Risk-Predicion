@@ -14,7 +14,7 @@ Chronic disease drives significant insurance claim costs. Blanket intervention i
 ## Financial Assumptions
 - Intervention cost: **$90 per member**  
 - Claim reduction if correctly identified: **35%**  
-- Average annual diabetes claim cost: **$10,000**
+- Average annual diabetes claim cost: **$$12,022**
 
 ## Results
 - Best performing model: **Stacked Ensemble**  
